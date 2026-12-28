@@ -23,7 +23,7 @@ UAS Pemrograman Mobile II · Universitas Bandung After Rain · Desember 2026
 
 | Atribut | Isi |
 | --- | --- |
-| Nama produk | SIAKAD UBAR |
+| Nama produk | SIAKAD UBAR (kampus fiktif Universitas Bandung After Rain) |
 | Mata kuliah | Pemrograman Mobile II |
 | Dosen pengampu | Erryck Norrys, S.Kom. |
 | Kelas / semester | TIF K 24A / Ganjil 2026/2027 |
@@ -572,8 +572,8 @@ Desain dibuat di Figma (link dicantumkan di README) dan memakai Material Design 
 
 | Elemen | Nilai |
 | --- | --- |
-| Warna primer | #1F5FAE, biru logo UBAR (seed color `ColorScheme.fromSeed`) |
-| Warna sekunder | #7AB648, hijau logo UBAR |
+| Warna primer | #1F5FAE, biru utama UBAR (seed color `ColorScheme.fromSeed`) |
+| Warna sekunder | #7AB648, hijau utama UBAR |
 | Status | Sukses hijau, peringatan kuning, error merah dari ColorScheme |
 | Font | Poppins via google_fonts |
 | Skala teks | Material 3 TextTheme (displaySmall … labelSmall) |
