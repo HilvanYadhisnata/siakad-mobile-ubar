@@ -1,4 +1,17 @@
-# SIAKAD Mobile UBAR
+<p align="center">
+  <img src="assets/logo_ubar.png" alt="Logo UBAR" width="112" height="112">
+</p>
+
+<h1 align="center">SIAKAD Mobile UBAR</h1>
+
+<p align="center">
+  <img alt="Platform Android" src="https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white">
+  <img alt="Language Dart" src="https://img.shields.io/badge/Language-Dart-0175C2?logo=dart&logoColor=white">
+  <img alt="Framework Flutter 3.47" src="https://img.shields.io/badge/Framework-Flutter%203.47-02569B?logo=flutter&logoColor=white">
+  <img alt="Backend Supabase" src="https://img.shields.io/badge/Backend-Supabase-3FCF8E?logo=supabase&logoColor=white">
+  <img alt="State Provider" src="https://img.shields.io/badge/State-Provider-1F5FAE">
+  <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/License-MIT-D22128"></a>
+</p>
 
 Aplikasi Sistem Informasi Akademik (SIAKAD) berbasis Flutter untuk UAS Pemrograman Mobile II. Aplikasinya memakai kampus fiktif, Universitas Bandung After Rain (UBAR). Admin mengelola data akademik, mahasiswa mengisi KRS, dan dosen memberi nilai dalam satu alur yang saling terhubung. Backend memakai Supabase (PostgreSQL, Auth, Row Level Security).
 
@@ -57,3 +70,7 @@ _Minimal 2 screenshot ditambahkan di `docs/screenshots/` setelah fitur selesai._
    ```bash
    flutter build apk --release --dart-define-from-file=env.json
    ```
+
+## Lisensi
+
+Kode proyek ini memakai [lisensi MIT](LICENSE).
