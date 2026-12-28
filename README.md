@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo_ubar.png" alt="Logo UBAR" width="112" height="112">
+  <img src="assets/logo_ubar_horizontal.png" alt="Logo UBAR, Universitas Bandung After Rain" width="320" height="112">
 </p>
 
 <h1 align="center">SIAKAD Mobile UBAR</h1>
