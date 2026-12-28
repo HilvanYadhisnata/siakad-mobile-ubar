@@ -1,6 +1,6 @@
 # PRD Aplikasi SIAKAD Mobile (Flutter)
 
-UAS Pemrograman Mobile II · Universitas Bandung After Rain · Desember 2026
+UAS Pemrograman Mobile II · Desember 2026
 
 ## Daftar Isi
 
@@ -27,7 +27,7 @@ UAS Pemrograman Mobile II · Universitas Bandung After Rain · Desember 2026
 | Mata kuliah | Pemrograman Mobile II |
 | Dosen pengampu | Erryck Norrys, S.Kom. |
 | Kelas / semester | TIF K 24A / Ganjil 2026/2027 |
-| Program studi | Teknik Informatika — Universitas Bandung After Rain |
+| Program studi | Teknik Informatika |
 | Platform | Android (Flutter), min. Android 8.0 (API 26) |
 | Versi dokumen | 1.2 |
 | Status | Final |
