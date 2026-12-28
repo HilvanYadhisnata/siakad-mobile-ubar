@@ -29,7 +29,7 @@ UAS Pemrograman Mobile II · Universitas Teknologi Bandung · Desember 2026
 | Kelas / semester | TIF K 24A / Ganjil 2026/2027 |
 | Program studi | Teknik Informatika — Universitas Teknologi Bandung |
 | Platform | Android (Flutter), min. Android 8.0 (API 26) |
-| Versi dokumen | 1.0 |
+| Versi dokumen | 1.1 |
 | Status | Final |
 | Tanggal pengumpulan | Sesuai jadwal UAS (Januari 2027) |
 | Repositori | GitHub, repository public `siakad-mobile-utb` (link dicantumkan saat pengumpulan) |
@@ -93,6 +93,7 @@ Beban diukur dengan story point (SP): 1 = sangat kecil, 2 = kecil, 3 = sedang, 5
 | 0.1 | 13-12-2026 | Hilvan Yadhisnata | Draft awal |
 | 0.2 | 26-12-2026 | Hilvan Yadhisnata | Menambahkan ketentuan wajib UAS (bagian 2.5) serta menyesuaikan FR, aturan bisnis, dan pengujian |
 | 1.0 | 28-12-2026 | Hilvan Yadhisnata | Backend Supabase, seluruh isian dilengkapi, timeline 4 minggu |
+| 1.1 | 28-12-2026 | Hilvan Yadhisnata | Alur branch: main, dev, dan branch per anggota |
 
 ## 2. Ringkasan dan Tujuan Produk
 
@@ -423,7 +424,7 @@ integration_test/
 ### 8.3 Konvensi
 
 - Nama file `snake_case.dart`, kelas `PascalCase`, variabel `camelCase`; tabel dan kolom database `snake_case`.
-- Branch Git: `main`, `dev`, `feature/<nama-fitur>`; commit mengikuti Conventional Commits (`feat:`, `fix:`).
+- Branch Git: `main` untuk rilis (hanya diisi dari `dev` menjelang demo), `dev` untuk integrasi (default branch), dan satu branch kerja per anggota dengan nama anggota (mis. `Hilvan`). Setiap anggota bekerja di branch-nya sendiri lalu membuka pull request ke `dev`; commit mengikuti Conventional Commits (`feat:`, `fix:`).
 - `flutter analyze` dan `dart format` dijalankan sebelum setiap pull request.
 - URL dan anon key Supabase dibaca dari `--dart-define` atau file `.env` yang tidak di-commit; contoh nilainya ada di `.env.example`.
 
