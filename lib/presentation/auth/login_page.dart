@@ -42,6 +42,8 @@ class _LoginPageState extends State<LoginPage> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
+                  Center(child: Image.asset('assets/logo_ubar.png', width: 72, height: 72, semanticLabel: 'Logo UBAR')),
+                  const SizedBox(height: 16),
                   Text('SIAKAD UBAR',
                       textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineSmall),
                   const SizedBox(height: 8),
