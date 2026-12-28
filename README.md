@@ -8,10 +8,10 @@ Dokumen kebutuhan lengkap: [docs/PRD_SIAKAD_Flutter.md](docs/PRD_SIAKAD_Flutter.
 
 | Nama | NPM | Peran |
 | --- | --- | --- |
-| _diisi_ | _diisi_ | Ketua & Arsitek Aplikasi |
-| _diisi_ | _diisi_ | UI/UX Lead |
-| _diisi_ | _diisi_ | Backend & Database Lead |
-| _diisi_ | _diisi_ | QA & Dokumentasi Lead |
+| Hilvan Yadhisnata | 24552011163 | Ketua & Arsitek Aplikasi |
+| Adrian Zidan | _diisi_ | _belum dibagi_ |
+| Hafizul | _diisi_ | _belum dibagi_ |
+| Radhitias | _diisi_ | _belum dibagi_ |
 
 ## Akun Uji
 

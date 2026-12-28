@@ -29,21 +29,21 @@ UAS Pemrograman Mobile II · Universitas Bandung After Rain · Desember 2026
 | Kelas / semester | TIF K 24A / Ganjil 2026/2027 |
 | Program studi | Teknik Informatika — Universitas Bandung After Rain |
 | Platform | Android (Flutter), min. Android 8.0 (API 26) |
-| Versi dokumen | 1.1 |
+| Versi dokumen | 1.2 |
 | Status | Final |
 | Tanggal pengumpulan | Sesuai jadwal UAS (Januari 2027) |
 | Repositori | GitHub, repository public `siakad-mobile-ubar` (link dicantumkan saat pengumpulan) |
 
 ### Anggota Tim
 
-Kelompok [nomor kelompok], 4 anggota. Setiap anggota memegang **satu peran pendukung** dan **satu modul aplikasi utuh** (layar Flutter, state, repository, query/RPC Supabase, dan unit test modul itu sendiri). Dengan begitu setiap orang mengerjakan frontend maupun backend, dan tidak ada yang hanya mengetik dokumen atau hanya mengerjakan backend.
+Kelompok [nomor kelompok], 4 anggota: Hilvan Yadhisnata, Adrian Zidan, Hafizul, dan Radhitias. Peran Anggota 2–4 dibagi dalam rapat kelompok. Setiap anggota memegang **satu peran pendukung** dan **satu modul aplikasi utuh** (layar Flutter, state, repository, query/RPC Supabase, dan unit test modul itu sendiri). Dengan begitu setiap orang mengerjakan frontend maupun backend, dan tidak ada yang hanya mengetik dokumen atau hanya mengerjakan backend.
 
 | No | Nama | NIM | Peran pendukung | Modul yang dipegang (end-to-end) |
 | --- | --- | --- | --- | --- |
-| 1 | [Nama Anggota 1] | [NIM] | Ketua & Arsitek Aplikasi | Autentikasi, Profil, Data Master Admin, Mode Gelap |
-| 2 | [Nama Anggota 2] | [NIM] | UI/UX Lead | KRS & Perwalian, Dashboard |
-| 3 | [Nama Anggota 3] | [NIM] | Backend & Database Lead | Jadwal, Presensi, Cache Offline |
-| 4 | [Nama Anggota 4] | [NIM] | QA & Dokumentasi Lead | Nilai/KHS/Transkrip, Pengumuman & Notifikasi |
+| 1 | Hilvan Yadhisnata | 24552011163 | Ketua & Arsitek Aplikasi | Autentikasi, Profil, Data Master Admin, Mode Gelap |
+| 2 | Belum dibagi (Adrian Zidan / Hafizul / Radhitias) | — | UI/UX Lead | KRS & Perwalian, Dashboard |
+| 3 | Belum dibagi (Adrian Zidan / Hafizul / Radhitias) | — | Backend & Database Lead | Jadwal, Presensi, Cache Offline |
+| 4 | Belum dibagi (Adrian Zidan / Hafizul / Radhitias) | — | QA & Dokumentasi Lead | Nilai/KHS/Transkrip, Pengumuman & Notifikasi |
 
 ### 1.1 Rincian Tanggung Jawab
 
@@ -94,6 +94,7 @@ Beban diukur dengan story point (SP): 1 = sangat kecil, 2 = kecil, 3 = sedang, 5
 | 0.2 | 26-12-2026 | Hilvan Yadhisnata | Menambahkan ketentuan wajib UAS (bagian 2.5) serta menyesuaikan FR, aturan bisnis, dan pengujian |
 | 1.0 | 28-12-2026 | Hilvan Yadhisnata | Backend Supabase, seluruh isian dilengkapi, timeline 4 minggu |
 | 1.1 | 28-12-2026 | Hilvan Yadhisnata | Alur branch: main, dev, dan branch per anggota |
+| 1.2 | 28-12-2026 | Hilvan Yadhisnata | Nama anggota kelompok; Hilvan sebagai Anggota 1 |
 
 ## 2. Ringkasan dan Tujuan Produk
 
@@ -707,5 +708,5 @@ Bobot di bawah adalah perkiraan tim, karena soal UAS tidak memuat rubrik. Kolom 
 
 | Peran | Nama | Tanda tangan | Tanggal |
 | --- | --- | --- | --- |
-| Ketua tim | Nama ketua kelompok |  |  |
+| Ketua tim | Hilvan Yadhisnata |  |  |
 | Dosen pengampu | Erryck Norrys, S.Kom. |  |  |
