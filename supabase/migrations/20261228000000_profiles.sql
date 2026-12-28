@@ -29,3 +29,8 @@ create policy "admin membaca semua profil" on public.profiles
 
 create policy "admin mengelola profil" on public.profiles
   for all using (public.auth_role() = 'admin') with check (public.auth_role() = 'admin');
+
+-- Hak akses Data API; tetap dibatasi RLS di atas. Ditulis eksplisit agar tidak bergantung
+-- pada opsi "Grant API access to new tables automatically" di dashboard.
+grant select, insert, update, delete on public.profiles to authenticated;
+grant execute on function public.auth_role() to authenticated;
