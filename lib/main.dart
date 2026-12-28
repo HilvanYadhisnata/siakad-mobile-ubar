@@ -39,6 +39,9 @@ class _SiakadAppState extends State<SiakadApp> {
         title: 'SIAKAD UBAR',
         debugShowCheckedModeBanner: false,
         theme: AppTheme.light,
+        darkTheme: AppTheme.dark,
+        // shortcut: mengikuti mode gelap HP; tombol ganti mode di Profil (FR-26) belum dibuat.
+        themeMode: ThemeMode.system,
         routerConfig: _router,
       ),
     );
