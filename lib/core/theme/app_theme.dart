@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 class AppTheme {
-  static const primary = Color(0xFF1F5FAE); // biru logo UTB
-  static const secondary = Color(0xFF7AB648); // hijau logo UTB
+  static const primary = Color(0xFF1F5FAE); // biru utama UBAR
+  static const secondary = Color(0xFF7AB648); // hijau utama UBAR
 
   static ThemeData get light {
     final scheme = ColorScheme.fromSeed(seedColor: primary, secondary: secondary);

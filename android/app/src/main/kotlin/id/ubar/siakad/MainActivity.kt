@@ -1,4 +1,4 @@
-package id.ac.utb.siakad_mobile_utb
+package id.ubar.siakad
 
 import io.flutter.embedding.android.FlutterActivity
 

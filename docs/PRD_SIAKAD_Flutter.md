@@ -23,7 +23,7 @@ UAS Pemrograman Mobile II · Universitas Teknologi Bandung · Desember 2026
 
 | Atribut | Isi |
 | --- | --- |
-| Nama produk | SIAKAD Mobile UTB |
+| Nama produk | SIAKAD UBAR (kampus fiktif Universitas Bandung After Rain) |
 | Mata kuliah | Pemrograman Mobile II |
 | Dosen pengampu | Erryck Norrys, S.Kom. |
 | Kelas / semester | TIF K 24A / Ganjil 2026/2027 |
@@ -98,7 +98,7 @@ Beban diukur dengan story point (SP): 1 = sangat kecil, 2 = kecil, 3 = sedang, 5
 
 ## 2. Ringkasan dan Tujuan Produk
 
-**Ringkasan:** SIAKAD Mobile UTB adalah aplikasi Android berbasis Flutter yang memungkinkan mahasiswa, dosen, dan admin akademik mengakses layanan SIAKAD seperti KRS, jadwal, nilai, KHS, presensi, dan pengumuman langsung dari ponsel.
+**Ringkasan:** SIAKAD UBAR adalah aplikasi Android berbasis Flutter yang memungkinkan mahasiswa, dosen, dan admin akademik mengakses layanan SIAKAD seperti KRS, jadwal, nilai, KHS, presensi, dan pengumuman langsung dari ponsel.
 
 ### 2.1 Latar Belakang
 
@@ -572,8 +572,8 @@ Desain dibuat di Figma (link dicantumkan di README) dan memakai Material Design 
 
 | Elemen | Nilai |
 | --- | --- |
-| Warna primer | #1F5FAE, biru logo UTB (seed color `ColorScheme.fromSeed`) |
-| Warna sekunder | #7AB648, hijau logo UTB |
+| Warna primer | #1F5FAE, biru utama UBAR (seed color `ColorScheme.fromSeed`) |
+| Warna sekunder | #7AB648, hijau utama UBAR |
 | Status | Sukses hijau, peringatan kuning, error merah dari ColorScheme |
 | Font | Poppins via google_fonts |
 | Skala teks | Material 3 TextTheme (displaySmall … labelSmall) |

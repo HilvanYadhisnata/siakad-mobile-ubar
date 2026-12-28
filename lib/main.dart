@@ -36,7 +36,7 @@ class _SiakadAppState extends State<SiakadApp> {
     return ChangeNotifierProvider.value(
       value: widget.auth,
       child: MaterialApp.router(
-        title: 'SIAKAD Mobile UTB',
+        title: 'SIAKAD UBAR',
         debugShowCheckedModeBanner: false,
         theme: AppTheme.light,
         routerConfig: _router,

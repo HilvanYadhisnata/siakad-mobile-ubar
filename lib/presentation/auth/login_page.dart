@@ -42,7 +42,7 @@ class _LoginPageState extends State<LoginPage> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  Text('SIAKAD Mobile UTB',
+                  Text('SIAKAD UBAR',
                       textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineSmall),
                   const SizedBox(height: 8),
                   const Text('Masuk dengan NIM, NIDN, atau username admin', textAlign: TextAlign.center),

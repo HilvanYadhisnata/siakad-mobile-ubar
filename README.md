@@ -1,6 +1,6 @@
-# SIAKAD Mobile UTB
+# SIAKAD Mobile UBAR
 
-Aplikasi Sistem Informasi Akademik (SIAKAD) berbasis Flutter untuk UAS Pemrograman Mobile II, Universitas Teknologi Bandung. Admin mengelola data akademik, mahasiswa mengisi KRS, dan dosen memberi nilai dalam satu alur yang saling terhubung. Backend memakai Supabase (PostgreSQL, Auth, Row Level Security).
+Aplikasi Sistem Informasi Akademik (SIAKAD) berbasis Flutter untuk UAS Pemrograman Mobile II, Universitas Teknologi Bandung. Aplikasinya memakai kampus fiktif, Universitas Bandung After Rain (UBAR), supaya tidak memakai nama dan logo kampus asli. Admin mengelola data akademik, mahasiswa mengisi KRS, dan dosen memberi nilai dalam satu alur yang saling terhubung. Backend memakai Supabase (PostgreSQL, Auth, Row Level Security).
 
 Dokumen kebutuhan lengkap: [docs/PRD_SIAKAD_Flutter.md](docs/PRD_SIAKAD_Flutter.md).
 
