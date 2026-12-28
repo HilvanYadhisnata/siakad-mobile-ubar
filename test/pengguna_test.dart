@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:siakad_mobile_utb/core/supabase/supabase_config.dart';
-import 'package:siakad_mobile_utb/data/models/pengguna.dart';
+import 'package:siakad_mobile_ubar/core/supabase/supabase_config.dart';
+import 'package:siakad_mobile_ubar/data/models/pengguna.dart';
 
 void main() {
   test('profil dipetakan ke class turunan sesuai peran', () {
